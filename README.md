@@ -85,6 +85,24 @@ The AI will analyze your debt patterns and suggest what to fix first.
 | `--no-ai` | Skip AI analysis | false |
 | `-o, --output <file>` | Save JSON report | - |
 
+## FAQ
+
+### What counts as technical debt?
+
+TODO/FIXME comments, lint suppressions, TypeScript `any` types, console.log statements, overly large files, and deep nesting. Each has a point value.
+
+### Is a score of 100 realistic?
+
+Rarely. Most healthy codebases score 80-95. Zero debt often means over-engineering. Focus on high-impact issues first.
+
+### Can I track debt over time?
+
+Yes. Use `-o report.json` to save reports and compare across commits. Integrate in CI to catch debt accumulation.
+
+### Why are TODO comments considered debt?
+
+They represent acknowledged work that hasn't been done. Stale TODOs from years ago are real debt. Fresh ones are fine.
+
 ## License
 
 MIT
