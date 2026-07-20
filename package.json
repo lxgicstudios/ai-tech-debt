@@ -13,7 +13,15 @@
     "code-quality",
     "cli",
     "analysis",
-    "refactoring"
+    "refactoring",
+    "developer-tools",
+    "devtools",
+    "maintenance",
+    "automation",
+    "typescript",
+    "code-review",
+    "metrics",
+    "coding-agent"
   ],
   "author": "LXGIC Studios",
   "license": "MIT",

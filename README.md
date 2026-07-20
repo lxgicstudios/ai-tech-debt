@@ -2,6 +2,15 @@
 
 Scan your codebase for technical debt and get an AI-powered debt score with prioritized fixes.
 
+
+## Works With
+
+- 🤖 Claude / Claude Code
+- 🔵 Cursor
+- 💚 GPT / ChatGPT
+- ⚡ Copilot
+- 🧩 MCP servers
+
 ## Install
 
 ```bash
